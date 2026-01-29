@@ -3,7 +3,7 @@ import express from "express";
 const app = express();
 const PORT = 3000;
 
-// mock data ตามโจทย์
+
 const profile = {
   name: "john",
   age: 20,
